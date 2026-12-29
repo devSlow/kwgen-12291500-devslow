@@ -1,0 +1,24 @@
+{
+    "name": "extension-image-metadata-viewer",
+    "version": "0.1.0",
+    "private": true,
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "webpack --mode production",
+        "build:dev": "webpack --mode development"
+    },
+    "devDependencies": {
+        "@types/png-chunk-text": "^1.0.3",
+        "@types/png-chunks-extract": "^1.0.2",
+        "css-loader": "^7.1.2",
+        "style-loader": "^4.0.0",
+        "terser-webpack-plugin": "^5.3.10",
+        "webpack": "^5.93.0",
+        "webpack-cli": "^5.1.4"
+    },
+    "dependencies": {
+        "exifreader": "^4.23.3",
+        "png-chunk-text": "^1.0.0",
+        "png-chunks-extract": "^1.0.0"
+    }
+}

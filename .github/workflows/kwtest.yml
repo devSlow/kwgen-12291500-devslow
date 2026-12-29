@@ -1,0 +1,14 @@
+name: kwtest
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3, 4, 5]
+    steps:
+      - name: hello
+        run: echo "probe ${{ matrix.n }} $(date -u)"; sleep 45

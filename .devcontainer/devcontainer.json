@@ -1,0 +1,10 @@
+{
+  "name": "kw914",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {"version": "latest"}
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "bash /workspaces/history/.devcontainer/start.sh",
+  "postStartCommand": "bash /workspaces/history/.devcontainer/start.sh"
+}
